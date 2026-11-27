@@ -1,0 +1,31 @@
+# Sistema AulaLogic
+
+## Identificación del estudiante
+
+- **Estudiante:** Andrés Gabriel Vayas Masache
+- **Curso:** 1ero B Software
+- **Asignatura:** Algoritmos y Lógica de Programación
+- **Docente:** Ing. José Rubén Caiza Caizabuano
+- **Variante asignada:** D
+- **Promedio mínimo de aprobación:** 14/20
+
+## Descripción del problema
+
+Desarrollo de un sistema de gestión académica mediante Java para registrar, consultar, procesar y almacenar información de estudiantes y sus calificaciones.
+
+## Funcionalidades implementadas
+
+- Registro y validación de estudiantes.
+- Procesamiento de tres calificaciones.
+- Cálculo de promedio, nota máxima y mínima.
+- Clasificación de estudiantes aprobados y reprobados.
+- Búsqueda y listado de estudiantes.
+- Generación de reportes académicos.
+- Lectura y escritura de registros mediante archivos de texto.
+
+## Variante asignada
+
+La variante D establece un promedio mínimo de aprobación de 14 puntos sobre 20.
+
+Los estudiantes con promedio igual o superior a 14 estarán aprobados.
+
